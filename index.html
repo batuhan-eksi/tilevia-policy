@@ -62,7 +62,7 @@
     <p>GEVGAMES (“we”) develops TileVia for Android. You can play without creating an account. The game saves your progress on your device. Analytics and advertising services may receive information about your device and activity when you open or use the game.</p>
     <nav aria-label="Jump to a section">
       <a href="#saves">Game data</a><a href="#analytics">Analytics</a><a href="#ads">Ads</a><a href="#purchases">Purchases</a>
-      <a href="#choices">Your choices</a><a href="#contact">Contact</a>
+      <a href="#choices">Your choices</a><a href="#contact">Contact</a><a href="terms.html">Terms of Service</a>
     </nav>
 
     <section id="saves">
@@ -74,12 +74,12 @@
     <section id="analytics">
       <h2>Google Analytics for Firebase</h2>
       <p>We use Google Analytics for Firebase to understand how people play, adjust puzzle difficulty and measure advertising revenue. TileVia sends Google information about level starts, outcomes, restarts, active play time, hints, daily challenges, themes bought with Gold, language selections and ad impressions, including revenue when available.</p>
-      <p>Google assigns an identifier to each app installation. Analytics can collect session and device information, approximate location, in-app purchase events and, when available and permitted, the Android advertising ID. Removing ads does not turn off analytics. Read about <a href="https://support.google.com/analytics/answer/11593727?hl=en">Google Analytics data collection</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. For questions or requests about our use of analytics, <a href="#contact">contact us</a>.</p>
+      <p>When analytics is enabled, Google assigns an app installation identifier and can collect session and device information, approximate location and purchase events. We disable Android advertising ID collection in Firebase Analytics. Removing ads does not turn off analytics. Read about <a href="https://support.google.com/analytics/answer/11593727?hl=en">Google Analytics data collection</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. For questions about analytics, <a href="#contact">contact us</a>.</p>
     </section>
 
     <section id="ads">
       <h2>Advertising and rewarded hints</h2>
-      <p>TileVia uses Unity LevelPlay to manage advertising, including Unity Ads. You may see an ad between levels or choose to watch a rewarded ad for a hint. The advertising software starts when the game opens, so some processing can occur even if you never choose a rewarded ad.</p>
+      <p>When ads are enabled, TileVia uses Unity LevelPlay to manage advertising, including Unity Ads. You may see an ad between levels or choose to watch a rewarded ad for a hint. Ad networks may process data when preparing ads even if you never choose a rewarded ad.</p>
       <p>Depending on your region, settings and the ad served, Unity and its advertising partners may collect and share the following information.</p>
       <ul>
         <li>Device and app identifiers, including the Android advertising ID when available, device model, operating system, language and app version.</li>
@@ -107,6 +107,9 @@
 
     <section id="choices">
       <h2>Your choices and rights</h2>
+      <p>Open <strong>Settings → Privacy Settings</strong> to control ads, ad personalization and game analytics. We save your choices on this device. You can play even if you reject all three. Turning off ads also disables rewarded ad hints. Turning off personalization alone allows ad requests with a signal declining personalized ads. Networks may still use device information to deliver and measure contextual ads and prevent fraud.</p>
+      <p>Without a saved choice, TileVia checks the mobile network country on your device. This estimate can be inaccurate. In the European Economic Area, the United Kingdom and Switzerland, or when the country is unknown, we ask before starting LevelPlay or Firebase Analytics. On the welcome screen, the two optional boxes in these regions start unchecked. Selecting personalized ads enables ad delivery and personalization. Selecting analytics enables game measurement. You can leave both unchecked and still play. Elsewhere, ads and analytics start by default with ad personalization off. You can change these choices in Settings, including allowing ads without personalization.</p>
+      <p>Changing your preferences stops new requests for disabled features. An advertising service that already started may remain loaded until you restart the game. Changing settings does not erase data already sent.</p>
       <ul>
         <li><strong>Advertising.</strong> You can skip optional rewarded ads. Search for “Ads” in Android settings to manage your advertising ID and privacy preferences. Available controls vary by device. Ads may still appear.</li>
         <li><strong>Unity data.</strong> Use the privacy icon in a Unity ad when available, or follow the instructions in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy</a> to manage personalization or request access or deletion.</li>
