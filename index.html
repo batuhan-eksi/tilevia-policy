@@ -62,7 +62,7 @@
     <p>GEVGAMES (“we”) develops TileVia for Android. You can play without creating an account. The game saves your progress on your device. Analytics and advertising services may receive information about your device and activity when you open or use the game.</p>
     <nav aria-label="Jump to a section">
       <a href="#saves">Game data</a><a href="#analytics">Analytics</a><a href="#ads">Ads</a><a href="#purchases">Purchases</a>
-      <a href="#choices">Your choices</a><a href="#contact">Contact</a><a href="terms.html">Terms of Service</a>
+      <a href="#choices">Your choices</a><a href="#contact">Contact</a><a href="https://batuhan-eksi.github.io/terms-of-service/">Terms of Service</a>
     </nav>
 
     <section id="saves">
@@ -73,22 +73,23 @@
 
     <section id="analytics">
       <h2>Google Analytics for Firebase</h2>
-      <p>We use Google Analytics for Firebase to understand how people play, adjust puzzle difficulty and measure advertising revenue. TileVia sends Google information about level starts, outcomes, restarts, active play time, hints, daily challenges, themes bought with Gold, language selections and ad impressions, including revenue when available.</p>
+      <p>When game analytics is enabled, we use Google Analytics for Firebase to understand how people play, adjust puzzle difficulty and measure advertising revenue. TileVia sends Google information about level starts, outcomes, restarts, active play time, hints, daily challenges, themes bought with Gold, language selections and ad impressions, including revenue when available.</p>
       <p>When analytics is enabled, Google assigns an app installation identifier and can collect session and device information, approximate location and purchase events. We disable Android advertising ID collection in Firebase Analytics. Removing ads does not turn off analytics. Read about <a href="https://support.google.com/analytics/answer/11593727?hl=en">Google Analytics data collection</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. For questions about analytics, <a href="#contact">contact us</a>.</p>
     </section>
 
     <section id="ads">
       <h2>Advertising and rewarded hints</h2>
-      <p>When ads are enabled, TileVia uses Unity LevelPlay to manage advertising, including Unity Ads. You may see an ad between levels or choose to watch a rewarded ad for a hint. Ad networks may process data when preparing ads even if you never choose a rewarded ad.</p>
-      <p>Depending on your region, settings and the ad served, Unity and its advertising partners may collect and share the following information.</p>
+      <p>When ads are enabled, TileVia uses Unity LevelPlay to manage advertising. LevelPlay selects ads from Unity Ads and Google AdMob, which compete to fill each ad request. You may see an ad between levels or choose to watch a rewarded ad for a hint. Ad networks may process data when preparing ads even if you never choose a rewarded ad.</p>
+      <p>Depending on your region, settings and the ad served, Unity, Google and their advertising partners may collect and share the following information.</p>
       <ul>
         <li>Device and app identifiers, including the Android advertising ID when available, device model, operating system, language and app version.</li>
         <li>IP address, network information and approximate location inferred from the IP address.</li>
         <li>Session and usage information, ad requests, views, taps, video completions, reward events, performance data and diagnostics.</li>
         <li>Purchase or conversion events where supported by the advertising service and enabled in the game.</li>
       </ul>
-      <p>These services use data to select and deliver ads, limit repetition, measure results, troubleshoot errors and prevent fraud. Where permitted, partners may use identifiers and activity across apps to personalize ads. Unity may share data with ad networks, advertisers and measurement providers for these purposes.</p>
-      <p>See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a> for details about partners, data use and privacy requests.</p>
+      <p>When you allow personalization, Unity, Google and their partners may use device identifiers and activity to tailor ads to your interests. Ad availability depends on the network and device settings. Providers may still process device information for ad delivery and fraud prevention.</p>
+      <p>These services use data to select and deliver ads, limit repetition, measure results, troubleshoot errors and prevent fraud. Unity and Google may share data with ad networks, advertisers and measurement providers for these purposes. TileVia passes your personalization choice to both services.</p>
+      <p>See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a> for details about partners, data use and privacy requests. For Google AdMob, see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
     </section>
 
     <section id="purchases">
@@ -107,12 +108,14 @@
 
     <section id="choices">
       <h2>Your choices and rights</h2>
-      <p>Open <strong>Settings → Privacy Settings</strong> to control ads, ad personalization and game analytics. We save your choices on this device. You can play even if you reject all three. Turning off ads also disables rewarded ad hints. Turning off personalization alone allows ad requests with a signal declining personalized ads. Networks may still use device information to deliver and measure contextual ads and prevent fraud.</p>
-      <p>Without a saved choice, TileVia checks the mobile network country on your device. This estimate can be inaccurate. In the European Economic Area, the United Kingdom and Switzerland, or when the country is unknown, we ask before starting LevelPlay or Firebase Analytics. On the welcome screen, the two optional boxes in these regions start unchecked. Selecting personalized ads enables ad delivery and personalization. Selecting analytics enables game measurement. You can leave both unchecked and still play. Elsewhere, ads and analytics start by default with ad personalization off. You can change these choices in Settings, including allowing ads without personalization.</p>
-      <p>Changing your preferences stops new requests for disabled features. An advertising service that already started may remain loaded until you restart the game. Changing settings does not erase data already sent.</p>
+      <p>You can review our <a href="https://batuhan-eksi.github.io/terms-of-service/">Terms of Service</a> and this policy in Settings. When you have not yet saved a choice, TileVia checks the mobile network country code locally, without GPS, to decide whether to ask for your consent. This estimate may differ from where you live.</p>
+      <p><strong>European Economic Area, UK, Switzerland and certain associated territories, or country unknown.</strong> A welcome screen asks for your choice. TileVia waits for your decision before starting Unity LevelPlay or Google Analytics for Firebase. Select <strong>Accept all</strong> to enable personalized advertising and game analytics, or <strong>Reject all</strong> to turn both off. Either choice lets you play. Rejecting personalization does not remove ads.</p>
+      <p><strong>All other regions.</strong> TileVia does not show the welcome screen. Personalized advertising and game analytics are on by default, and Unity LevelPlay and Google Analytics for Firebase start when you open the game. You can turn either one off in Settings at any time. If the game later detects one of the regions above before you have changed a setting, it shows the welcome screen.</p>
+      <p>When personalization is off, TileVia uses the same country code to decide how to deliver ads. If the code identifies the European Economic Area, the UK, Switzerland or certain associated territories, TileVia uses a built-in promotion instead of a network ad. If the code indicates another region or the country cannot be determined, TileVia may request non-personalized ads through Unity LevelPlay. These ads may still use device data for delivery, frequency limits and fraud prevention. A built-in promotion can also appear if the network has no ad available. It requires no external ad request or tracking. Remove Ads also removes this promotion.</p>
+      <p>TileVia saves the choices you make on the welcome screen or in Settings locally. Default settings are not saved as a choice. You can change either setting in Settings at any time. Turning off personalization stops new personalized ad requests. Turning off analytics stops future analytics collection. These changes do not delete data already received by providers. Clearing app storage resets your choices and removes local progress. For privacy requests, <a href="#contact">contact us</a>.</p>
       <ul>
         <li><strong>Advertising.</strong> You can skip optional rewarded ads. Search for “Ads” in Android settings to manage your advertising ID and privacy preferences. Available controls vary by device. Ads may still appear.</li>
-        <li><strong>Unity data.</strong> Use the privacy icon in a Unity ad when available, or follow the instructions in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy</a> to manage personalization or request access or deletion.</li>
+        <li><strong>Ad provider data.</strong> Use the privacy icon in an ad when available, manage Google ad personalization in <a href="https://myadcenter.google.com/">My Ad Center</a>, or follow the instructions in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy</a> to manage personalization or request access or deletion.</li>
         <li><strong>Google Play data.</strong> Use the <a href="https://myaccount.google.com/data-and-privacy">Data &amp; privacy controls in your Google Account</a> to manage your data. For Google Play or payment records, follow the instructions in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Google may retain certain transaction records even after a deletion request.</li>
         <li><strong>Local progress.</strong> You can <a href="#saves">clear the game’s local data</a> on your device. This does not erase information already held by advertising or payment providers.</li>
       </ul>
